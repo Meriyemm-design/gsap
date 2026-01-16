@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montseratt", sans-serif;
+  color: white;
+}
+
+html,
+body {
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #1a1a1a;
+}
+
+/*
+ #box {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background-color: blue;
+} */
+
+/* #box1 {
+  width: 250px;
+  height: 250px;
+  background-color: brown;
+} */
+
+/* 
+#box2 {
+  width: 250px;
+  height: 250px;
+  background-color: brown;
+  }
+  
+  #box3 {
+    width: 0;
+  height: 0;
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  border-bottom: 250px solid orchid;
+  } */
+
+/* #menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 100px;
+    cursor: pointer;
+    background-color: darkcyan;
+    }
+    
+    #menu2 {
+      display: flex;
+      gap: 40px;
+      list-style: none;
+      cursor: pointer;
+      }
+      
+      h2 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 80px;
+        white-space: nowrap;
+        } */
+/* #page1 {
+  width: 100%;
+  height: 100vh;
+  background-color: chocolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+
+/* 
+#page2 {
+  width: 100%;
+  height: 100vh;
+  background-color: green;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+h1, h2 {
+  font-size: 50px;
+  position: relative;
+} */
+/* 
+#page3 {
+  width: 100%;
+  height: 100vh;
+  background-color: pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#page {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+
+
+#page1 {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(16, 124, 124, 0.4);
+}
+
+#page1 h1{
+  font-size: 40vw;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#page2 {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(59, 103, 15, 0.536);
+}
+
+#page2 h1{
+  font-size: 35vw;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+#page3, #page4 {
+  width: 100%;
+  height: 100vh;
+  background-color: darkcyan;
+}
+
+#page3 h1{
+  font-size: 35vw;
+  white-space: nowrap;
+}

@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: "Montseratt", sans-serif; */
+  color: white;
+}
+
+html,
+body {
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #111;
+}
+
+#string {
+  height: 300px;
+  width: 100%;
+  /* background-color: blueviolet; */
+  /* overflow: hidden; */
+}
+
+/* 
+#string svg{
+    background-color: aqua;
+} */
